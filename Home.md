@@ -1,1 +1,1 @@
-Welcome to the CNP6-ABHD2 wiki!
+Welcome to the wiki for the CNP6-ABHD2 project. You can navigate with the menu to the right. The aim of the wiki is to summarise the current status of the project. Detailed discussions can be found in the Issues. 

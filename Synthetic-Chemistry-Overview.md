@@ -1,0 +1,1 @@
+There is some discussion on the purchase/synthesis of potential inhibitors for ABHD2 in [Issue 1](https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/issues/1)

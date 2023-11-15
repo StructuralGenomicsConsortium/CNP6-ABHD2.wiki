@@ -1,3 +1,12 @@
+## Is the literature mechanism correct?
+
+As is described in [ABHD2 Background](https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/wiki/ABHD2-Background), ABHD2 is thought to be  activated in the presence of progesterone, allowing it to catalyse the degradation of 2AG. This leads to sperm hyperactivation.
+
+However, when DSF (described [here](https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/wiki/Current-Assays#differential-scanning-fluorimetry-dsf)) was used to investigate interactions between ABHD2 (L33-E425) and progesterone, no significant shift in melting temperature was observed.  This indicates that there was no stabilization and thereby interaction between progesterone and ABHD2 (L33-E425). 
+
+<img width="572" alt="image" src="https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/assets/112560282/484afc02-34c1-4dfe-8f93-f86c34ac5450">
+
+
 ## Subcellular Localisation
 
 Based on results from Genscript, which showed no secretion of the protein but only high molecular-weight aggregates under oxidative conditions, as well as the lack of disulfide bonds in the structure prediction by AlphaFold and behavior of the protein in buffer (stable in the presence of reducing agent), the extracellular localization of ABHD2 was put into question.

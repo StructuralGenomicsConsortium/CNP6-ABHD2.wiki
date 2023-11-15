@@ -14,6 +14,8 @@
 
 [[Current Assays]]
 
+[[Other Information]]
+
 
 ### Synthetic Chemistry
 

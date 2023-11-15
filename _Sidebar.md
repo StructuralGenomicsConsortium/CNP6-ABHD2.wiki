@@ -1,20 +1,28 @@
 ### Background
+
+[[Rules of Participation]]
+
 [[Origins of this Project]]
 
 [[The Story so Far]]
 
-[[Rules of Participation]]
+### ABHD2
 
-### Structure-Activity Relationships
+[[Protein Background]]
+
+[[Protein Production]]
+
+[[Current Assays]]
 
 [[What is Known About ABHD2]]
 
-[[Biological Data Not Yet Incorporated into this Wiki]]
-
 ### Synthetic Chemistry
+
 [[Synthetic Chemistry Overview]]
 
-[[Surrounding Chemical Space]]
+[[Urea Compounds]]
+
+[[Boryl Compounds]]
 
 [[Desirable Compounds Not Yet Synthesised]]
 

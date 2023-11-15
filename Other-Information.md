@@ -6,6 +6,10 @@ However, when DSF (described [here](https://github.com/StructuralGenomicsConsort
 
 <img width="572" alt="image" src="https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/assets/112560282/484afc02-34c1-4dfe-8f93-f86c34ac5450">
 
+In the p-nitrophenyl octanoate (p-NPO) assay (described [here](https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/wiki/Current-Assays#activity-assays)), no effect on the enzymatic activity of ABHD2 was observed with progesterone present. This was trialled at two different concentrations of protein.
+
+<img width="423" alt="image" src="https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/assets/112560282/a07b2343-5bdd-4820-9e45-c18ba70aa242">
+
 
 ## Subcellular Localisation
 

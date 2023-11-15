@@ -8,13 +8,12 @@
 
 ### ABHD2
 
-[[Protein Background]]
+[[ABHD2 Background]]
 
 [[Protein Production]]
 
 [[Current Assays]]
 
-[[What is Known About ABHD2]]
 
 ### Synthetic Chemistry
 

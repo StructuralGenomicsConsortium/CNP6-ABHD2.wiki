@@ -19,7 +19,7 @@
 
 ### Synthetic Chemistry
 
-[[Chemistry Overview]]
+[[Synthetic Chemistry Overview]]
 
 [[Urea Compounds]]
 

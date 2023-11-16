@@ -22,6 +22,3 @@ Mutational screening using the [PROSS tool](https://pross.weizmann.ac.il/step/pr
 * Protein Expression and Purification, 2008, 58, 210–221 [doi: 10.1016/j.pep.2007.11.008](https://doi.org/10.1016/j.pep.2007.11.008)
 * Nature Methods, 2008, 5, 135-146 [doi: 10.1038/nmeth.f.202](https://doi.org/10.1038/nmeth.f.202)
 * Structural Genomics. Methods in Molecular Biology, vol 1091, 55–72 [doi:10.1007/978-1-62703-691-7_4](https://doi.org/10.1007/978-1-62703-691-7_4)
-* Biochemistry, 2020, 59, 183–196 [doi: 10.1021/acs.biochem.9b00703](https://doi.org/10.1021/acs.biochem.9b00703)
-* Nature Communications, 2020, 11, 4046 [doi: 10.1038/s41467-020-17862-6](https://doi.org/10.1038/s41467-020-17862-6)Biosci Rep, 2016, 36, e00358. [doi: 10.1042/BSR20160033](https://doi.org/10.1042/bsr20160033)
-* Nature Chemical Biology, 2015, 11, 536–541 [doi: 10.1038/nchembio.1867](https://doi.org/10.1038/nchembio.1867)

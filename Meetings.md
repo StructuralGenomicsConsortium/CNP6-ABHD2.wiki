@@ -1,0 +1,1 @@
+Information on meetings can be found in the [issues tab](https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/issues).

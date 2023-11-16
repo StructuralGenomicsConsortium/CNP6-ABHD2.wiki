@@ -19,6 +19,8 @@ Below are some images describing the purification process. Overall, 0.45 mg was 
 
 Mutational screening using the [PROSS tool](https://pross.weizmann.ac.il/step/pross-terms/) was used to create three constructs with 9, 18, and 33 mutations inserted, based on multiple sequence alignment, to increase solubility and stability. Only small amounts (less than 1 mg) of each construct could be extracted for the constructs carrying 18 and 33 mutations, that however displayed activity in a general hydrolase activity assay.
 
+
+### References
 * Protein Expression and Purification, 2008, 58, 210–221 [doi: 10.1016/j.pep.2007.11.008](https://doi.org/10.1016/j.pep.2007.11.008)
 * Nature Methods, 2008, 5, 135-146 [doi: 10.1038/nmeth.f.202](https://doi.org/10.1038/nmeth.f.202)
 * Structural Genomics. Methods in Molecular Biology, vol 1091, 55–72 [doi:10.1007/978-1-62703-691-7_4](https://doi.org/10.1007/978-1-62703-691-7_4)

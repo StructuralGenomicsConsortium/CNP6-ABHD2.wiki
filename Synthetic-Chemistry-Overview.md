@@ -6,11 +6,19 @@ A paper from 2019 described the selective inhibition of ABHD2 by urea compounds 
 
 From this, urea compounds were purchased/synthesised and assayed with ABHD2. More information is in [Urea Compounds](https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/wiki/Urea-Compounds).
 
+
+
 ## Boryl Compounds
 
-**Where did this start??**
+A paper published in 2015 describes the use of "borofragments", which were identified as covalent inhibitors of ABHD10 (Chem. Comm. 2015, 51, 3608-3611 [doi: 10.1039/C4CC09107H](https://doi.org/10.1039/C4CC09107H)). They utilised the MIDA group as a  protecting group for boronic acids, which is slowly hydrolysed under biological conditions.
+
+![c4cc09107h-s3_hi-res](https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/assets/112560282/b4df6309-754a-435d-b7b5-7fad6ba5c6ac)
+
+
 
 From this, boryl compounds were assayed with ABHD10. More information is in [Boryl Compounds](https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/wiki/Boryl-Compounds).
+
+
 
 ## Quinazoline Compounds
 

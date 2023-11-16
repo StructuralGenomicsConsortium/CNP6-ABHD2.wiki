@@ -9,14 +9,7 @@ Although found in multiple tissues, ABHD2 has been shown to play an essential pa
 
 
 ### References:
-1. Biochimica et Biophysica Acta – Molecular and Cell Biology of Lipids, 2013, 1831, 792–802, [doi: 10.1016/j.bbalip.2013.01.002](https://doi.org/10.1016/j.bbalip.2013.01.002)
-2. Journal of Assisted Reproduction and Genetics, 2020, 37, 243–256 [doi: 10.1007/s10815-019-01679-4](https://doi.org/10.1007/s10815-019-01679-4)
-3. Science, 2016, 352, 555–559 [doi: 10.1126/science.aad688](https://doi.org/10.1126/science.aad6887)
-4. Proc Natl Acad Sci USA, 2017, 114, 5743–5748 [doi: 10.1073/pnas.170036711](https://doi.org/10.1073/pnas.1700367114)
-5. Protein Expression and Purification, 2008, 58, 210–221 [doi: 10.1016/j.pep.2007.11.008](https://doi.org/10.1016/j.pep.2007.11.008)
-6. Nature Methods, 2008, 5, 135-146 [doi: 10.1038/nmeth.f.202](https://doi.org/10.1038/nmeth.f.202)
-7. Structural Genomics. Methods in Molecular Biology, vol 1091, 55–72 [doi:10.1007/978-1-62703-691-7_4](https://doi.org/10.1007/978-1-62703-691-7_4)
-8. Biochemistry, 2020, 59, 183–196 [doi: 10.1021/acs.biochem.9b00703](https://doi.org/10.1021/acs.biochem.9b00703)
-9. Nature Communications, 2020, 11, 4046 [doi: 10.1038/s41467-020-17862-6](https://doi.org/10.1038/s41467-020-17862-6)
-10. Biosci Rep, 2016, 36, e00358. [doi: 10.1042/BSR20160033](https://doi.org/10.1042/bsr20160033)
-11. Nature Chemical Biology, 2015, 11, 536–541 [doi: 10.1038/nchembio.1867](https://doi.org/10.1038/nchembio.1867)
+* Biochimica et Biophysica Acta – Molecular and Cell Biology of Lipids, 2013, 1831, 792–802, [doi: 10.1016/j.bbalip.2013.01.002](https://doi.org/10.1016/j.bbalip.2013.01.002)
+* Journal of Assisted Reproduction and Genetics, 2020, 37, 243–256 [doi: 10.1007/s10815-019-01679-4](https://doi.org/10.1007/s10815-019-01679-4)
+* Science, 2016, 352, 555–559 [doi: 10.1126/science.aad688](https://doi.org/10.1126/science.aad6887)
+* Proc Natl Acad Sci USA, 2017, 114, 5743–5748 [doi: 10.1073/pnas.170036711](https://doi.org/10.1073/pnas.1700367114)

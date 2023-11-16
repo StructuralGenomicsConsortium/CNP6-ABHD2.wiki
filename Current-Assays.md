@@ -15,3 +15,10 @@ Alternatively, a second, fluorescence based, activity assay was developed for AB
 ## Cellular Thermal Shift Assay (CETSA)
 
 SGC Toronto is investigating using cellular thermal shift assays (CETSA) coupled to HiBit as a detection method (as described in Scientific Reports, 2018, 8, 9472 [doi: 10.1038/s41598-018-27834-y](https://doi.org/10.1038/s41598-018-27834-y))
+
+
+
+### References
+* Biochemistry, 2020, 59, 183–196 [doi: 10.1021/acs.biochem.9b00703](https://doi.org/10.1021/acs.biochem.9b00703)
+* Nature Communications, 2020, 11, 4046 [doi: 10.1038/s41467-020-17862-6](https://doi.org/10.1038/s41467-020-17862-6)Biosci Rep, 2016, 36, e00358. [doi: 10.1042/BSR20160033](https://doi.org/10.1042/bsr20160033)
+* Nature Chemical Biology, 2015, 11, 536–541 [doi: 10.1038/nchembio.1867](https://doi.org/10.1038/nchembio.1867)

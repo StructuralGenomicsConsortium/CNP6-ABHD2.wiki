@@ -23,13 +23,18 @@ Oliver assayed these compounds in the p-nitrophenyl octanoate assay (more detail
 
 ![image](https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/assets/112560282/4498c14e-15af-47b0-8428-06208542786b)
 
-From this, the top compounds were assayed in the 7-HCA assay (more details in [Current Assays](https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/wiki/Current-Assays)). The best results are shown below and also in this [data warrior file](https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/blob/main/File%20Diary/Urea%20Compounds/2023/Oliver's%20Results%20from%20Initial%20Set/ABHD2_SAR_230712.dwar).
+From this, the top compounds were assayed in the 7-HCA assay (more details in [Current Assays](https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/wiki/Current-Assays)). The best results are shown below, with IC50 values underneath the structures, and also in this [data warrior file](https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/blob/main/File%20Diary/Urea%20Compounds/2023/Oliver's%20Results%20from%20Initial%20Set/ABHD2_SAR_230712.dwar).
 
 <img width="1477" alt="Screenshot 2023-11-16 110405" src="https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/assets/112560282/fbf23b5c-9fe6-4b3c-b1c1-1e1dbe7bc54f">
 
 Mass spectrometry was used to discover that CBK600218 is a covalent inhibitor of ABHD2. This is thought to be through attach of nucleophilic serine and elimination of biphenyl triazole. For this reason, work has not progressed on this target. CBK600191 was found to be the best non-covalent inhibitor, therefore further work has involved this structure.
 
 ![image](https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/assets/112560282/3b3be3fe-698e-454a-be5b-2c3178777fd0)
+
+NanoDSF and CETSA (more details in [Current Assays](https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/wiki/Current-Assays)) was used to assess whether CBK600191 and CBK600192 stabilised ABHD2. The results, below, show that both stabilise ABHD2, with a greater effect from CBK600191.
+
+![image](https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/assets/112560282/fc98657a-e98d-4488-886a-aaeba4237d3d)
+
 
 ## Second Set of Urea Compounds
 

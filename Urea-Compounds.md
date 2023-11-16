@@ -35,6 +35,10 @@ NanoDSF and CETSA (more details in [Current Assays](https://github.com/Structura
 
 ![image](https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/assets/112560282/fc98657a-e98d-4488-886a-aaeba4237d3d)
 
+The single enantiomers of CBK600192 were synthesised and were seen to have similar melting temperatures by nanoDSF to each other and the racemic compound. This was discussed in [issue #7](https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/issues/7).  
+Racemic 𝝙Tm = 8.9 °C  
+R enantiomer 𝝙Tm = 12.2 °C  
+S enantiomer 𝝙Tm = 9.5 °C  
 
 ## Second Set of Urea Compounds
 

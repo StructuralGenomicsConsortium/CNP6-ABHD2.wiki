@@ -6,7 +6,7 @@ A paper from 2019 described the selective inhibition of ABHD2 by urea compounds 
 
 ## First Set of Urea Compounds
 
-From the above result, a number of compounds were synthesised and purchased. This is discussed in [issue #1](https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/issues/1)
+From the above result, a number of compounds were synthesised and purchased. This is discussed in [issue #1](https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/issues/1).
 
 Paulina Ribera, a Masters student from SIGMA Clermont Graduate School of Engineering in Aubière, France, supervised by Martin Haraldsson and Tobias Koolmeister, synthesised the below compounds. Here are the structures as a [Data Warrior file](https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/blob/main/File%20Diary/Urea%20Compounds/Older/ABHD2_Pauline.dwar) and her [full report](https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/blob/main/File%20Diary/Urea%20Compounds/Older/Pauline.Ribera.report.pdf).
 
@@ -27,11 +27,11 @@ From this, the top compounds were assayed in the 7-HCA assay (more details in [C
 
 <img width="1477" alt="Screenshot 2023-11-16 110405" src="https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/assets/112560282/fbf23b5c-9fe6-4b3c-b1c1-1e1dbe7bc54f">
 
-Mass spectrometry was used to discover that CBK600218 is a covalent inhibitor of ABHD2. This is thought to be through attach of nucleophilic serine and elimination of biphenyl triazole. For this reason, work has not progressed on this target. CBK600191 was found to be the best non-covalent inhibitor, therefore further work has involved this structure.
+Mass spectrometry was used to discover that CBK600218 is a covalent inhibitor of ABHD2. This is thought to be through attack of nucleophilic serine and elimination of biphenyl triazole. For this reason, work has not progressed on this target. CBK600191 was found to be the best non-covalent inhibitor, therefore further work has involved this structure.
 
 ![image](https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/assets/112560282/3b3be3fe-698e-454a-be5b-2c3178777fd0)
 
-NanoDSF and CETSA (more details in [Current Assays](https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/wiki/Current-Assays)) was used to assess whether CBK600191 and CBK600192 stabilised ABHD2. The results, below, show that both stabilise ABHD2, with a greater effect from CBK600191.
+NanoDSF and CETSA (more details in [Current Assays](https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/wiki/Current-Assays)) were used to assess whether CBK600191 and CBK600192 stabilised ABHD2. The results, below, show that both stabilise ABHD2, with a greater effect from CBK600191.
 
 ![image](https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/assets/112560282/fc98657a-e98d-4488-886a-aaeba4237d3d)
 

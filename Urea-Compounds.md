@@ -47,3 +47,27 @@ It was decided that the below set of compounds should be synthesised and assayed
 ![image](https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/assets/112560282/f3e22678-b8a6-4528-af92-a61752c6de41)
 
 
+The synthesis mostly involved the below procedure:
+
+<img width="536" alt="1697472360477 (1)" src="https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/assets/112560282/c523a7f5-829c-46eb-9e3b-e0dafdfdab4d">
+
+To 1.0 equiv. amine in CH2Cl2 (0.15 M) under argon was added 3.0 equiv. triethylamine then 2.0 equiv. acyl chloride. The reaction was stirred for 3 h at room temperature then was concentrated under vacuum to provide crude product. Reverse phase flash column chromatography was performed (5-100% MeOH in water).
+
+Where the acyl chloride was not commercially available, the below reaction was performed:
+
+<img width="548" alt="1699543697937" src="https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/assets/112560282/e8efcfb5-1c4d-4609-967b-06cb5678898e">
+
+To 1.0 equiv. amine 1 in CH2Cl2 (0.15 M) under argon at 0 °C was added 2.0 equiv. triethylamine then 1.0 equiv. of triphosgene and the reaction stirred for 2 h at 0 °C. In another flask, to 3.0 equiv. amine 2 in CH2Cl2 (0.3 M) under argon was added 3.0 equiv. triethylamine. This was added to the amine 1 solution dropwise at 0 °C then stirred at RT for 2 h. The sample was concentrated under vacuum to provide crude product. Reverse phase flash column chromatography was performed (5-100% MeOH in water).
+**Note:** triphosgene is very toxic therefore it needs to be carefully handled and only used in a fumehood.
+
+More detail can be found in [Eve Carter's ELN (UCL)](https://uk-mynotebook.labarchives.com/share/Eve%2520Carter/MC4wfDE4MjI2LzAvVHJlZU5vZGUvNDkxNjAyOTg5fDAuMA==) (short: https://tinyurl.com/EveCarterELN)
+
+## Future compounds to be synthesised?
+
+The second set of urea compounds have been synthesised and will be tested in the previously discussed assays. We have so far only considered a small amount of structural variation. Future structures could include (check above to see what has already been tried):
+* different electron or donating groups on each of the 3 rings
+* different sized rings in all 3 positions
+* fused or spiro additional rings
+* thiourea rather than urea
+
+If you want to synthesise a compound for this project, we can test anything in the established assays.

@@ -12,4 +12,4 @@ The synthesis of these compounds is very simple, as described [here](https://git
 
 For example: 
 
-<img width="722" alt="image" src="https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/assets/112560282/eba551d7-cb4a-4e4e-97a9-c377227b4bfc">
+<img width="751" alt="image" src="https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/assets/112560282/acd723e5-5a64-4797-b8e7-559322458160">

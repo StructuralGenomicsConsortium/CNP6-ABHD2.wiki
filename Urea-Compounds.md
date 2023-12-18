@@ -72,7 +72,7 @@ The second set of urea compounds have been synthesised and will be tested in the
 
 For example: 
 
-<img width="722" alt="image" src="https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/assets/112560282/eba551d7-cb4a-4e4e-97a9-c377227b4bfc">
+<img width="751" alt="image" src="https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/assets/112560282/0046e414-1adf-4e7e-a040-1a0287a48996">
 
 
 

@@ -65,9 +65,15 @@ More detail can be found in [Eve Carter's ELN (UCL)](https://uk-mynotebook.labar
 ## Future compounds to be synthesised?
 
 The second set of urea compounds have been synthesised and will be tested in the previously discussed assays. We have so far only considered a small amount of structural variation. Future structures could include (check above to see what has already been tried):
-* different electron or donating groups on each of the 3 rings
+* different electron withdrawing or donating groups on each of the 3 rings
 * different sized rings in all 3 positions
 * fused or spiro additional rings
 * thiourea rather than urea
+
+For example: 
+
+<img width="722" alt="image" src="https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/assets/112560282/eba551d7-cb4a-4e4e-97a9-c377227b4bfc">
+
+
 
 If you want to synthesise a compound for this project, we can test anything in the established assays.

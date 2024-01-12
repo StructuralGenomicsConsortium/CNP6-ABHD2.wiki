@@ -2,7 +2,7 @@
 
 Detailed information is available in [openlabnotebooks](https://openlabnotebooks.org/recombinant-expression-and-purification-of-abhd2-from-e-coli/) and is also available on [zenodo](https://zenodo.org/record/7696914#.ZAI8nmnMI2w).
 
-His6-FLAG-ABHD2(33-425) has been successfully expressed in _E. coli_ and purified, with detailed information in the above links. Compared to previous attempts, the team at SGC Toronto found that addition of 1% Triton X-100 to the lysis buffer could substantially increase the amounts of soluble ABHD2, based on the observation from cell-free expression, where soluble ABHD2 could retained in solution by addition of a detergent.
+His6-FLAG-ABHD2(33-425) has been successfully expressed in _E. coli_ and purified, with detailed information in the above links. Compared to previous attempts, the team at SGC Toronto found that addition of 1% Triton X-100 to the lysis buffer could substantially increase the amounts of soluble ABHD2. This was based on an observation from cell-free expression, where soluble ABHD2 could be retained in solution by addition of a detergent.
 
 Below are some images describing the purification process. Overall, 0.45 mg was purified from 11 L of growth, with lots of protein lost during size exclusion chromatography. Activity was confirmed in an assay with  p-nitrophenyl butyrate (PNPB), as described in [current assays](https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/wiki/Current-Assays).
 

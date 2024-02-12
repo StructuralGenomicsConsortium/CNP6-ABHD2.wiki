@@ -49,15 +49,15 @@ It was decided that the below set of compounds should be synthesised and assayed
 
 The synthesis mostly involved the below procedure:
 
-<img width="536" alt="1697472360477 (1)" src="https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/assets/112560282/c523a7f5-829c-46eb-9e3b-e0dafdfdab4d">
+<img width="565" alt="image" src="https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/assets/112560282/8c1415e7-de45-487d-b413-be6bb8ce2136">
 
-To 1.0 equiv. amine in CH2Cl2 (0.15 M) under argon was added 3.0 equiv. triethylamine then 2.0 equiv. acyl chloride. The reaction was stirred for 3 h at room temperature then was concentrated under vacuum to provide crude product. Reverse phase flash column chromatography was performed (5-100% MeOH in water).
+To amine (0.20 mmol, 1.0 equiv.) in CH2Cl2 (1.0 mL) under argon was added triethylamine (0.60 mmol, 3.0 equiv.) then acyl chloride (0.30 mmol, 1.5 equiv.). The reaction was stirred at room temperature and monitored by LCMS. If, after 2 h, a significant quantity of amine starting material was present, more triethylamine (0.60 mmol, 3.0 equiv.) then acyl chloride (0.30 mmol, 1.5 equiv.) were added. The sample was concentrated under reduced pressure to provide crude product. Reverse phase flash column chromatography was performed (5–100% methanol in water) with UV detection at 208 nm to give the product.
 
 Where the acyl chloride was not commercially available, the below reaction was performed:
 
-<img width="548" alt="1699543697937" src="https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/assets/112560282/e8efcfb5-1c4d-4609-967b-06cb5678898e">
+<img width="811" alt="image" src="https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/assets/112560282/2c4f3481-87d0-4b0c-95fb-f341d0fa3766">
 
-To 1.0 equiv. amine 1 in CH2Cl2 (0.15 M) under argon at 0 °C was added 2.0 equiv. triethylamine then 1.0 equiv. of triphosgene and the reaction stirred for 2 h at 0 °C. In another flask, to 3.0 equiv. amine 2 in CH2Cl2 (0.3 M) under argon was added 3.0 equiv. triethylamine. This was added to the amine 1 solution dropwise at 0 °C then stirred at RT for 2 h. The sample was concentrated under vacuum to provide crude product. Reverse phase flash column chromatography was performed (5-100% MeOH in water).
+To amine 1 (0.20 mmol, 1.0 equiv.) in CH2Cl2 (1.0 mL) under argon at 0 °C was added triethylamine (0.40 mmol, 2.0 equiv.) then triphosgene (0.20 mmol, 1.0 equiv.). The reaction was stirred at 0 °C until completion as indicated by TLC. In another flask, to amine 2 (0.60 mmol, 3.0 equiv.) in CH2Cl2 (1.0 mL) under argon at room temperature was added triethylamine (0.60 mmol, 3.0 equiv.). This was added to the previous solution dropwise at 0 °C then stirred at room temperature and monitored by LCMS. The sample was concentrated under reduced pressure to provide crude product. Reverse phase flash column chromatography was performed (5–100% methanol in water) with UV detection at 208 nm to give the product.
 **Note:** triphosgene is very toxic therefore it needs to be carefully handled and only used in a fumehood.
 
 More detail can be found in [Eve Carter's ELN (UCL)](https://uk-mynotebook.labarchives.com/share/Eve%2520Carter/MC4wfDE4MjI2LzAvVHJlZU5vZGUvNDkxNjAyOTg5fDAuMA==) (short: https://tinyurl.com/EveCarterELN)

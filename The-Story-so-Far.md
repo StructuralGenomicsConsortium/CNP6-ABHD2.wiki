@@ -4,7 +4,7 @@ The Structural Genomics Consortium (SGC) has been funded by the Bill & Melinda G
 
 Although found in multiple tissues, ABHD2 has been shown to play an essential part in sperm hyperactivation – the process that kicks the motility of a sperm into overdrive. ABHD2 is thought to be activated in the presence of progesterone, allowing it to catalyse the degradation of 2AG. However, our results indicate that ABHD2 does not interact with progesterone, causing us to question this mechanism.
 
-More information on this can be found in [Background](https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/wiki/ABHD2-Background) and [Is the literature mechanism correct?](https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/wiki/Other-Information#is-the-literature-mechanism-correct).
+More information on this can be found in [Background](https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/wiki/ABHD2-Background) and [Is the literature mechanism correct?](https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/wiki/Other-Information#is-the-literature-mechanism-correct). The biology project champion has also summarised the first year of the project [here](https://openlabnotebooks.org/one-year-of-abhd2-where-are-we-now/).
 
 ![image](https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/assets/112560282/681bc40d-6588-4ce8-926c-97d8a7628fb8)
 

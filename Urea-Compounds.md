@@ -63,6 +63,4 @@ To amine 1 (0.20 mmol, 1.0 equiv.) in CH2Cl2 (1.0 mL) under argon at 0 °C was a
 More detail can be found in [Eve Carter's ELN (UCL)](https://uk-mynotebook.labarchives.com/share/Eve%2520Carter/MC4wfDE4MjI2LzAvVHJlZU5vZGUvNDkxNjAyOTg5fDAuMA==) (short: https://tinyurl.com/EveCarterELN)
 
 ## Summary of results
-![Figure 2A updtaed](https://github.com/user-attachments/assets/ae074310-640f-4da0-9e19-22af9c68eedf)
-
-
+![Figure 2A updtaed](https://github.com/user-attachments/assets/30440b01-fa11-4b0e-a39c-a70b21b6efb3)

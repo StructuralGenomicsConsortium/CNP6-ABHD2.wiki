@@ -62,18 +62,6 @@ To amine 1 (0.20 mmol, 1.0 equiv.) in CH2Cl2 (1.0 mL) under argon at 0 °C was a
 
 More detail can be found in [Eve Carter's ELN (UCL)](https://uk-mynotebook.labarchives.com/share/Eve%2520Carter/MC4wfDE4MjI2LzAvVHJlZU5vZGUvNDkxNjAyOTg5fDAuMA==) (short: https://tinyurl.com/EveCarterELN)
 
-## Future compounds to be synthesised?
+## Summary of results
 
-The second set of urea compounds have been synthesised and will be tested in the previously discussed assays. We have so far only considered a small amount of structural variation. Future structures could include (check above to see what has already been tried):
-* different electron withdrawing or donating groups on each of the 3 rings
-* different sized rings in all 3 positions
-* fused or spiro additional rings
-* thiourea rather than urea
-
-For example: 
-
-<img width="751" alt="image" src="https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/assets/112560282/0046e414-1adf-4e7e-a040-1a0287a48996">
-
-
-
-If you want to synthesise a compound for this project, we can test anything in the established assays.
+![Figure 2A updtaed](https://github.com/user-attachments/assets/5dfa1b8d-096f-4de3-87dd-c8965a9d4256)

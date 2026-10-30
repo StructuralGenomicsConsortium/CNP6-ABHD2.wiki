@@ -12,13 +12,14 @@ More information on this can be found in [Background](https://github.com/Structu
 
 His6-FLAG-ABHD2(33-425) has been successfully expressed in _E. coli_ and purified, thanks to work at SGC Toronto and SGC Stockholm. More detailed information is in [Protein Production](https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/wiki/Protein-Production).
 
-![Picture1](https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/assets/112560282/9319e63e-6901-49ac-ab7d-663068006be3)
 
 ## Results
 
 Building on literature reports of ABHD inhibitors, several compounds have been purchased or synthesised and assayed against ABHD2. An overview of these structures can be found in [Synthetic Chemistry Overview](https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/wiki/Synthetic-Chemistry-Overview), with information about the assays used [here](https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/wiki/Current-Assays).
 
-Current work involves CBK600191, which was found to have an IC50 of 310 nM. It was also seen to stabilise ABHD2 in nanoDSF by 14.2 °C and in CETSA by 13.4 °C. We are currently in the process of synthesising analogues of CBK600191 in an attempt to find a better inhibitor. More information can be found [here](https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/wiki/Urea-Compounds).
+Compound CBK600191 was found to have an IC50 of 310 nM for the racemate. It was also seen to stabilise ABHD2 in nanoDSF by 14.2 °C and in CETSA by 13.4 °C. The (_R_) and (_S_) enantiomers were also synthesized and tested, and the (_R_)-isomer was found to be the more active compound with an IC50 of 220 nM, compared to 2.1 μM for the (_S_)-isomer. Several other analogues were tested, but (_R_)-CBK600191 remained the most potent of those tested. More information on the molecules synthesized and tested can be found [here](https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/wiki/Urea-Compounds).
+
+This work was recently published and can be found [here](https://pubmed.ncbi.nlm.nih.gov/42212558/). 
 
 ![image](https://github.com/StructuralGenomicsConsortium/CNP6-ABHD2/assets/112560282/327e8102-5b7e-49ec-8b75-b4dd5f4857de)
 
